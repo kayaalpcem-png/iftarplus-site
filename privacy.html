@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iftar + Gizlilik Politikası</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.7; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 28px; color: #f5a623; margin-bottom: 8px; }
+  .subtitle { color: #888; font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 18px; color: #f5a623; margin: 32px 0 12px; }
+  p, li { font-size: 15px; color: #ccc; margin-bottom: 12px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  strong { color: #e8e8e8; }
+  .highlight { background: #1a1a1a; border-left: 3px solid #f5a623; padding: 16px 20px; border-radius: 8px; margin: 16px 0; }
+  a { color: #f5a623; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #222; color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>iftar + Gizlilik Politikası</h1>
+  <p class="subtitle">Son güncelleme: 7 Aralık 2026 · iOS ve Android</p>
+
+  <div class="highlight">
+    <p><strong>Kısaca:</strong> iftar + tamamen ücretsizdir ve reklam içermez. Verileriniz satılmaz, reklam için kullanılmaz ve üçüncü kişilerle paylaşılmaz. Hesabınızı ve sunucudaki tüm verilerinizi dilediğiniz an uygulamanın içinden silebilirsiniz.</p>
+  </div>
+
+  <h2>1. Veri sorumlusu</h2>
+  <p>iftar + uygulaması Cem Kayaalp tarafından geliştirilmektedir. Sorularınız ve talepleriniz için: <a href="mailto:kayaalp_cem@hotmail.com">kayaalp_cem@hotmail.com</a></p>
+
+  <h2>2. Hesap ve giriş</h2>
+  <p>Verilerinizi cihazlarınız arasında yedeklemek için uygulamaya <strong>Google ile</strong> veya <strong>Apple ile</strong> giriş yaparsınız. Giriş Google Firebase Authentication üzerinden yapılır ve bu hizmette şunlar tutulur:</p>
+  <ul>
+    <li>Giriş sağlayıcısının verdiği e-posta adresi (Apple ile girişte e-postanızı gizlemeyi seçerseniz Apple'ın ürettiği yönlendirme adresi),</li>
+    <li>Google'ın verdiği ad ve profil bilgisi (Google ile girişte),</li>
+    <li>Hesabınıza ait teknik kimlik ve son giriş zamanı.</li>
+  </ul>
+  <p>E-posta adresiniz uygulamanın veritabanına yazılmaz; yedekleriniz e-postanızdan türetilmeyen anonim bir anahtar altında saklanır.</p>
+
+  <h2>3. Sunucuda saklanan veriler (yedekleme)</h2>
+  <p>Girdiğiniz ibadet kayıtları, telefonunuzu değiştirdiğinizde veya uygulamayı yeniden kurduğunuzda kaybolmasın diye Google Firebase Firestore'da yedeklenir:</p>
+  <ul>
+    <li><strong>İbadet kayıtları:</strong> oruç takibi, kaza orucu ve kaza namazı sayıları, namaz günleri, Cuma ve teravih sayıları, zikir sayısı ve hedefi, okunan sure sayısı, hatim ilerlemesi.</li>
+    <li><strong>Aile takibi:</strong> bu özelliği kullanırsanız eklediğiniz aile üyelerinin <strong>adı, yaşı</strong>, seçtiğiniz simge, oruç ve ibadet kayıtları, puan ve rozetleri. Bu bilgileri siz girersiniz; başka bir kişinin bilgisini eklerken onun (çocuksa velisinin) bilgisi dahilinde eklemenizi rica ederiz.</li>
+    <li><strong>İbadet Ormanı:</strong> seçtiğiniz il ve ağaç sayınız. İl haritasındaki toplam sayılar bu veriden, kimliğiniz gösterilmeden hesaplanır.</li>
+  </ul>
+
+  <h2>4. Yalnızca cihazınızda kalan veriler</h2>
+  <ul>
+    <li><strong>Konum:</strong> namaz vakitleri ve kıble yönü cihazınızda hesaplanır; konumunuz bizim sunucumuza gönderilmez. Yalnızca seçtiğiniz il (İbadet Ormanı için) yedeklenir.</li>
+    <li><strong>Kamera ve fotoğraflar:</strong> İftar Albümü fotoğrafları, takvim kartları ve videolar yalnızca cihazınızda ve sizin seçtiğiniz albümde saklanır; sunucuya yüklenmez. Kamera, sizin başlattığınız fotoğraf ve artırılmış gerçeklik (AR) özellikleri için kullanılır.</li>
+    <li><strong>Hareket sensörleri:</strong> kıble pusulası için kullanılır, kaydedilmez.</li>
+    <li><strong>Ayarlar ve tercihler</strong> (tema, bildirim saatleri vb.).</li>
+  </ul>
+
+  <h2>5. Kullandığımız dış hizmetler</h2>
+  <ul>
+    <li><strong>Google Firebase</strong> (giriş, veritabanı, bildirim): yedekleriniz Google altyapısında, Avrupa Birliği'ndeki (Frankfurt, Almanya) sunucularda saklanır; giriş hesabı bilgileri Google'ın küresel altyapısında tutulur. Bu nedenle verileriniz Türkiye dışına aktarılmaktadır. <a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgisi</a></li>
+    <li><strong>Google ile Giriş / Apple ile Giriş:</strong> yalnızca giriş için.</li>
+    <li><strong>Bildirimler:</strong> Firebase Cloud Messaging ile tüm kullanıcılara giden genel duyurular gönderilir; kişiye özel bildirim profili tutulmaz. Namaz vakti hatırlatmaları cihazınızda kurulur.</li>
+    <li><strong>Cami Bul:</strong> yakındaki camileri bulmak için o anki konumunuz iOS'ta Apple Haritalar'a, Android'de OpenStreetMap (Overpass) servisine gönderilir. Android'de harita Google Haritalar ile gösterilir.</li>
+    <li><strong>Kur'an dinleme</strong> (islamic.network, mp3quran.net) ve <strong>zekât hesaplayıcı</strong> için altın, gümüş ve döviz fiyatları (gold-api.com, truncgil.com, er-api.com): bu servislere kişisel bilginiz gönderilmez; her internet isteğinde olduğu gibi IP adresinizi görebilirler.</li>
+    <li><strong>Destek Ol (bağış):</strong> isteğe bağlı bağışlar App Store veya Google Play üzerinden yapılır. Ödeme bilgilerinizi biz görmeyiz ve saklamayız.</li>
+    <li><strong>Adhan</strong> (açık kaynak kütüphane): namaz vakti hesabı cihazda yapılır, veri göndermez.</li>
+  </ul>
+  <p>Uygulamada reklam, reklam kimliği, analiz veya izleme aracı yoktur.</p>
+
+  <h2>6. Verilerin kullanım amacı</h2>
+  <ul>
+    <li>Namaz vakitlerini, kıble yönünü ve takvimi göstermek,</li>
+    <li>İbadet kayıtlarınızı cihazlarınız arasında yedeklemek ve geri yüklemek,</li>
+    <li>İbadet Ormanı haritasında il bazında toplam sayıları göstermek,</li>
+    <li>Genel duyuru ve hatırlatma bildirimleri göndermek.</li>
+  </ul>
+
+  <h2>7. Saklama süresi ve silme</h2>
+  <p>Sunucudaki verileriniz siz silene kadar saklanır. Silmek için:</p>
+  <ul>
+    <li>Uygulamada <strong>Ayarlar › Verilerimi Sil</strong>: cihazdaki verileriniz, sunucudaki yedeğiniz, İbadet Ormanı kaydınız ve giriş hesabınız kalıcı olarak silinir.</li>
+    <li>Uygulamaya erişemiyorsanız: <a href="hesap-sil.html">Hesap silme talebi</a> sayfasındaki adımları izleyin.</li>
+  </ul>
+
+  <h2>8. Haklarınız</h2>
+  <p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme gibi haklara sahipsiniz. Talepleriniz için <a href="mailto:kayaalp_cem@hotmail.com">kayaalp_cem@hotmail.com</a> adresine yazabilirsiniz.</p>
+
+  <h2>9. Çocuklar</h2>
+  <p>iftar + her yaştan kullanıcının içeriğine uygundur. Hesap açma ve giriş <strong>13 yaş ve üzeri</strong> kullanıcılar içindir; 13 yaşından küçükler hesap açmamalıdır. Daha küçük çocukların ibadet takibi, ebeveynin kendi hesabındaki Aile özelliğiyle yapılabilir. 13 yaşından küçük bir çocuğa ait hesap açıldığını fark ederseniz bize yazın; hesabı ve verileri sileriz.</p>
+
+  <h2>10. Değişiklikler</h2>
+  <p>Bu politika güncellendiğinde yeni hali bu sayfada yayınlanır ve üstteki tarih değişir.</p>
+
+  <div class="footer">© 2026 Cem Kayaalp · iftar + ücretsiz ve reklamsızdır.</div>
+</div>
+</body>
+</html>
